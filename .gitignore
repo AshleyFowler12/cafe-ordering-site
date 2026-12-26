@@ -65,3 +65,5 @@ artifacts/
 *.db
 *.sqlite
 *.sqlite3
+cafe-ordering-site/cafe.db-shm
+cafe-ordering-site/cafe.db-wal
